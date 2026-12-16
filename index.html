@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riyazat for Android: free download</title>
+<meta name="description" content="Riyazat is a free Android app with prayer times, adhan, Qibla, the Quran in Hindi, Urdu and English, and daily duas. No ads, no account.">
+<meta name="theme-color" content="#0B1B2E">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:Manrope;src:url(img/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--navy:#0B1B2E;--gold:#D9B45A;--cream:#F4EEDD;--paper:#F1F4EF;--ink:#14251F;--soft:#4A5C54;--green:#3D6B58;--tint:#DFE9E1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 1.0625rem/1.6 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--green);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{line-height:1.15;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.65rem,4vw,2.25rem);font-weight:700;letter-spacing:-.02em}
+h3{font-size:1.125rem;font-weight:700}
+p{margin:.6rem 0 0;max-width:62ch}
+.w{width:min(68rem,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(3rem,8vw,5.5rem) 0}
+/* hero */
+.top{background:var(--navy);color:var(--cream);overflow:hidden}
+.top .w{display:grid;gap:2.5rem;padding-top:2rem}
+.brand{display:flex;align-items:center;gap:.75rem;font-weight:700;font-size:1.25rem}
+.brand img{width:3rem;border-radius:.75rem}
+h1{font-size:clamp(2.2rem,7.5vw,3.9rem);font-weight:700;letter-spacing:-.035em;margin-top:2.25rem}
+.top p{color:#C9CEC9;font-size:1.125rem;max-width:44ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.5rem;margin-top:1.75rem;padding:.75rem 1.75rem;border-radius:1.75rem;background:var(--gold);color:var(--navy);font-weight:700;font-size:1.125rem;text-decoration:none;transition:background .15s}
+.btn:hover{background:#E7C67A}
+.top .meta{font-size:.9375rem;margin-top:.9rem}
+.top .meta a{color:var(--gold)}
+.arch{width:min(21rem,100%);margin-inline:auto;border:3px solid var(--gold);border-bottom:0;border-radius:50vw 50vw 0 0;padding:.6rem .6rem 0}
+.arch div{border-radius:50vw 50vw 0 0;overflow:hidden;background:#F1F4EF;padding-top:6.5rem;height:35rem}
+@media(min-width:52rem){
+ .top .w{grid-template-columns:1.15fr .85fr;gap:4rem}
+ .arch{align-self:end;margin-top:1.5rem}
+ .copy{padding-bottom:5rem}
+ h1{margin-top:4rem}
+}
+/* contents */
+.shots{display:grid;gap:2.5rem;margin:2.5rem 0 0;padding:0;list-style:none}
+.shots .pic{height:20rem;overflow:hidden;border-radius:1.5rem 1.5rem 0 0;border:1px solid #CBD8CF;border-bottom:0;margin-bottom:1.1rem;background:#fff}
+.shots .pic img{width:100%}
+@media(min-width:48rem){.shots{grid-template-columns:repeat(3,1fr);gap:2rem}}
+.more{margin-top:2.5rem;padding-top:1.25rem;border-top:1px solid #CBD8CF}
+/* install */
+.how{background:var(--tint)}
+.how .w{display:grid;gap:2.5rem}
+@media(min-width:52rem){.how .w{grid-template-columns:1.1fr .9fr;gap:4.5rem;align-items:start}}
+.steps{counter-reset:s;list-style:none;margin:1.75rem 0 0;padding:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 1.6rem 3.5rem}
+.steps li:before{content:counter(s);position:absolute;left:0;top:-.15rem;width:2.25rem;height:2.6rem;border-radius:1.2rem 1.2rem .3rem .3rem;background:var(--green);color:#fff;font-weight:700;display:grid;place-items:center}
+.steps p{margin-top:.25rem}
+details{border-bottom:1px solid #B4C7BA}
+summary{cursor:pointer;padding:1rem 0;font-weight:700}
+details p{margin:0 0 1rem}
+/* text */
+.text h3{margin-top:1.75rem}
+.sum{overflow-wrap:anywhere;font:400 .875rem/1.5 ui-monospace,Consolas,monospace}
+.todo{background:#FFE08A;color:#14251F;padding:0 .3em}
+footer{background:var(--navy);color:#C9CEC9;font-size:.9375rem}
+footer .w{padding:3rem 0}
+footer a{color:var(--gold)}
+footer h2{color:var(--cream);font-size:1.25rem;letter-spacing:0}
+footer p{max-width:78ch}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+ <div class="copy">
+  <div class="brand"><img src="img/icon.png" alt="" width="48" height="48">Riyazat</div>
+  <h1>Know when it’s time to pray. Keep up with the rest.</h1>
+  <p>Prayer times and adhan for your city, the Quran with Hindi, Urdu and English meanings, and 84 everyday duas. It’s free, with no ads and no account.</p>
+  <a class="btn" href="https://github.com/Anas3rdshade/riyazat/releases/download/v2.5.0/riyazat-2.5.0.apk" download>Download for Android</a>
+  <p class="meta">Version 2.5.0, 53 MB, for Android 8 or newer. <a href="#install">How to install it</a></p>
+ </div>
+ <div class="arch"><div><img src="img/home.webp" width="720" height="1227" alt="Riyazat’s Today screen, with a countdown to the next prayer and the day’s prayer times"></div></div>
+</div></header>
+
+<main>
+<section><div class="w">
+ <h2>What you get</h2>
+ <ul class="shots">
+  <li><div class="pic"><img loading="lazy" src="img/quran.webp" width="720" height="1227" alt="The list of surahs in Riyazat"></div><h3>All 114 surahs</h3><p>Arabic text with Hindi, Urdu and English meanings, and recitation by Mishary Rashid Alafasy.</p></li>
+  <li><div class="pic"><img loading="lazy" src="img/duas.webp" width="720" height="1227" alt="A dua with Arabic, Hindi and roman text"></div><h3>84 duas you can follow</h3><p>Read them in Arabic, Hindi letters or roman letters. Tap to count your repeats.</p></li>
+  <li><div class="pic"><img loading="lazy" src="img/namaz.webp" width="720" height="1227" alt="The rakat table for each prayer"></div><h3>Rakats at a glance</h3><p>Sunnat, farz, witr and nafl for every namaz (Hanafi), plus wuzu, ghusl and tayammum.</p></li>
+ </ul>
+ <p class="more">There’s also a Qibla compass, a qada counter, tasbih, reminders, the kalmas and Urdu lessons. Prayer times, the Quran text and duas work without internet, and so does the recitation of Al-Faatiha and surahs 78 to 114. Other surahs need internet to play, or you can download them once and keep them.</p>
+</div></section>
+
+<section class="how" id="install"><div class="w">
+ <div>
+  <h2>Install it in a minute or two</h2>
+  <p>Riyazat isn’t on the Play Store, so Android will ask you to confirm a few times. Open this page on the phone you want it on.</p>
+  <ol class="steps">
+   <li><h3>Download the file</h3><p>Tap “Download for Android” above. If your browser warns about this type of file, choose to keep it.</p></li>
+   <li><h3>Open it</h3><p>Tap the finished download in your notifications, or find it in your Downloads folder.</p></li>
+   <li><h3>Allow the install</h3><p>The first time, Android asks whether this browser may install apps. Tap Settings, switch it on and go back.</p></li>
+   <li><h3>Tap Install</h3><p>Then open Riyazat, pick your city and allow notifications. The adhan can’t play on time without them.</p></li>
+  </ol>
+ </div>
+ <div>
+  <h3>If something gets in the way</h3>
+  <details open><summary>Samsung says the app was blocked</summary><p>Newer Galaxy phones have Auto Blocker switched on. Go to Settings, then Security and privacy, then Auto Blocker. Turn it off, install Riyazat, and turn it back on.</p></details>
+  <details><summary>Play Protect shows a warning</summary><p>Play Protect may say it hasn’t seen an app from this developer before. If it offers to scan the app, let it. If the scan says the app is harmful, don’t install it. Write to us instead.</p></details>
+  <details><summary>It says “App not installed”</summary><p>Check that you have some free space, then download the file again in case it was cut short.</p></details>
+  <details><summary>The adhan is late or silent</summary><p>Some phones stop apps in the background to save battery. Open Riyazat and follow the “Fix” message on the Today screen if you see one.</p></details>
+  <details><summary>How do I get updates?</summary><p>Riyazat can’t update itself. Come back to this page, download the new version and install it over the old one. Don’t uninstall first, or you’ll lose your records.</p></details>
+  <details><summary>Is there an iPhone version?</summary><p>No, Android only.</p></details>
+ </div>
+</div></section>
+
+<section id="privacy"><div class="w text">
+ <h2>Your data stays on your phone</h2>
+ <p><strong>Riyazat has no account, no ads, no analytics and no trackers. We don’t receive your data.</strong></p>
+ <h3>What the app keeps</h3>
+ <p>Your location or chosen city, prayer settings, namaz records, tasbih counts and reminders are stored on your phone. Prayer times and Qibla direction are worked out there too.</p>
+ <h3>Location</h3>
+ <p>If you allow it, Riyazat uses your location for prayer times and Qibla. You can pick a city by hand instead. If you turn on Travel mode, Riyazat collects location data to update your prayer times as you travel, even when the app is closed or not in use. That location stays on your phone.</p>
+ <h3>When it uses the internet</h3>
+ <p>Recitation that isn’t in the app comes from cdn.islamic.network. Like any website, that service sees your IP address and which surah you asked for. The Qibla map, nearby mosques and Stories open your browser, maps app or YouTube, and those have their own privacy policies.</p>
+ <h3>Backup and deleting</h3>
+ <p>If Android backup is on, your phone may save Riyazat’s settings, including saved locations, to your own Google account. To delete everything, uninstall the app and remove that backup.</p>
+ <h3>Children, changes and questions</h3>
+ <p>Riyazat doesn’t knowingly collect personal information from anyone, including children. If this policy changes, we’ll post it here with a new date. Questions: <a href="mailto:anas.quadri007@gmail.com">anas.quadri007@gmail.com</a>.</p>
+ <p>Published by Anas quadri and faimida shaikh. Last updated 16 December 2026.</p>
+</div></section>
+</main>
+
+<footer><div class="w">
+ <h2>Credits and source code</h2>
+ <p>Riyazat is based on <a href="https://github.com/meypod/al-azan-compose">Al-Azan</a> by meypod, changed for this app. It’s free software under the <a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL-3.0 licence</a>, and you may use, share and change it under the same terms. <a href="https://github.com/Anas3rdshade/riyazat/releases/download/v2.5.0/riyazat-2.5.0-source.zip" download>Download the source code for version 2.5.0</a>.</p>
+ <p>Quran text: Tanzil Project (tanzil.net), CC BY 3.0, verbatim. IndoPak Quran text and font: DigitalKhatt (digitalkhatt.org), MIT and OFL 1.1. Ayah timings: worked out from Quran.com timestamps. English translation: Rowwad Translation Center, QuranEnc.com v1.0.22. Urdu translation: Muhammad Ibrahim Junagarhi, QuranEnc.com v1.1.3. Hindi: the same Urdu translation, written in Hindi letters for this app. Recitation: Mishary Rashid Alafasy via Islamic Network (alquran.cloud). Dua Arabic and transliteration: House of Islam for Developers. Dua Hindi/Urdu meanings: written for this app. City list: GeoNames (geonames.org), CC BY 4.0. All copyright for Adhan voices belongs to their respective owners.</p>
+ <p>To check your download, its SHA-256 is:</p><p class="sum">aff93547cb91808db7e212cc7dfc97e953acdda40e07ed1ae75d0a77804871f3</p>
+</div></footer>
+</body>
+</html>
